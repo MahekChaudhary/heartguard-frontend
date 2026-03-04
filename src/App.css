@@ -1,0 +1,117 @@
+/* HeartGuard AI Custom Styles */
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Utility classes */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+.animate-pulse-soft {
+  animation: pulse-soft 2s infinite;
+}
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.1);
+}
+/* Button press effect */
+.btn-press {
+  transition: transform 0.15s ease;
+}
+.btn-press:active {
+  transform: scale(0.98);
+}
+/* Glass effect */
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+/* Risk level backgrounds with gradients */
+.risk-very-low {
+  background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+}
+.risk-low {
+  background: linear-gradient(135deg, #22c55e 0%, #4ade80 100%);
+}
+.risk-moderate {
+  background: linear-gradient(135deg, #eab308 0%, #facc15 100%);
+}
+.risk-high {
+  background: linear-gradient(135deg, #ea580c 0%, #f97316 100%);
+}
+.risk-critical {
+  background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+}
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+/* Focus states */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.1);
+}
+/* Loading spinner */
+.spinner {
+  animation: spin 1s linear infinite;
+}
+/* Prose overrides */
+.prose h4 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+/* Progress bar animation */
+.progress-animate {
+  transition: width 1s ease-out;
+}
+/* Map container */
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+}
+/* Tooltip styles */
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
